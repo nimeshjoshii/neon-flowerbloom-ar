@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+env/
+
+# Python bytecode/cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environment files
+.env
+
+# VS Code / editor settings
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Local output/log files
+*.log
+screenshots/
+output/
+saved_frames/
+
+# Common Python packaging artifacts
+*.egg-info/
+build/
+dist/
